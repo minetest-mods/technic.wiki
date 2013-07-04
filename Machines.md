@@ -1,3 +1,3 @@
 - [Generators.](https://github.com/m97/technic/wiki/Generators)
 - [Consumers.](https://github.com/RealBadAngel/technic/wiki/Consumers)
-- Other.
+- [Other machines.](https://github.com/RealBadAngel/technic/wiki/Other-machines.)
