@@ -1,3 +1,3 @@
-- Generators.
+- [Generators.](https://github.com/m97/technic/wiki/Generators)
 - Consumers.
 - Other.
