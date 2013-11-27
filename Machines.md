@@ -1,7 +1,7 @@
 ## Machine details
-- [Generators](https://github.com/minetest-technic/technic/wiki/Generators)
-- [Consumers](https://github.com/minetest-technic/technic/wiki/Consumers)
-- [Others](https://github.com/minetest-technic/technic/wiki/Other-machines.)
+- [[Generators]]
+- [[Consumers]]
+- [[Other machines]]
 
 ## Overview
 Many of the important machines in Technic run on electricity, using wires to connect generators with the consuming machines. These electric circuits consist of a generator, a consumer, wiring, and a switching station. Every independent circuit requires all 4 of these elements to function. In general the machines are all connected on the bottom by wire. Machines should be placed first and then the wire placed under and around them. The wiring should automatically adjust itself to connect to each machine and adjacent wires. If the wiring looks incorrect, it's likely that it won't work so be sure to check this!
