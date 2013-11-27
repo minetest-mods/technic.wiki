@@ -9,9 +9,7 @@ Many of the important machines in Technic run on electricity, using wires to con
 Circuits are also grouped into 3 different categories based on how much power they transfer and the corresponding voltage: low voltage (LV), medium voltage (MV), and high voltage (MV). The base level for all electronics is low voltage, so if voltage isn't specified for a electrical component, you may safely assume it's low voltage. Most low-voltage components are upgradable to medium- and high-voltage through further crafting. To get started, you won't need to worry about any MV or HV components, and the basic low-voltage components are fine.
 
 ## Getting started
-The first machines that you will want to build are the coal-fired furnace, which relies solely on cobblestone (which is the result of mining stone). With the coal fired furnace, brick can be made from clay (clay can be found just below the water near sandy beaches, often under a layer of sand).
-
-Now that you can make bricks, you can build a coal-
+The first machines that you will want to build are the coal-fired furnace, which relies solely on cobblestone (which is the result of mining stone). With the coal fired furnace, brick can be made from clay (clay can be found just below the water near sandy beaches, often under a layer of sand). Copper wire can also be made from the copper ingots smelted here.
 
 The first step to working with the more advanced machines are to get a basic electrical circuit set up for converting coal into power for other machines. This will rely on the following:
   * 1x Coal furnace
