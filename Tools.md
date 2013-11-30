@@ -20,5 +20,8 @@ This electric tool is a substantial upgrade above the pickaxe that you start min
 
 **Note:** The mark2 and mark3 lasers are not implemented yet.
 
+## Sonic screwdriver (electric) ![sonic screwdriver icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_sonic_screwdriver.png)
+This electric tool is used for arranging machines if they weren't placed correctly initially. Punching machines with the sonic screwdriver equipped will rotate it around the Y-axis. You are likely to never need this tool, but it can be useful in specific situations.
+
 ## Tree tap (manual) ![tree tap icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_tree_tap.png)
 This manual tool allows for harvesting latex from rubber trees. Extracting latex can be done by hitting rubber trees with it yields for 1 latex. The rubber tree will regenerate its latex supply over the course of a day.
