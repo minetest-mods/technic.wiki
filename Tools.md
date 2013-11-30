@@ -25,3 +25,6 @@ This electric tool is used for arranging machines if they weren't placed correct
 
 ## Tree tap (manual) ![tree tap icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_tree_tap.png)
 This manual tool allows for harvesting latex from rubber trees. Extracting latex can be done by hitting rubber trees with it yields for 1 latex. The rubber tree will regenerate its latex supply over the course of a day.
+
+## Wrench (manual) ![wrench icon](https://raw.github.com/minetest-technic/technic/master/wrench/textures/technic_wrench.png)
+The manual tool allows for moving blocks which contain an inventory, like chests. A shift-right-click on a machine/chest will immediately add it to the inventory.
