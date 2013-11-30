@@ -13,6 +13,8 @@ This electric tool illumates the area in front of the player. While it is electr
 ## Mining drill ![mining drill mk1 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_drill.png) ![mining drill mk2 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_drill_mk2.png) ![mining drill mk3 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_drill_mk3.png)
 This electric tool operates similarly to a pickaxe, though every block takes exactly one click to drill out. While the Mining Laser allows for faster collection of bulk minerals, it's cutting path can sometimes be undesirable, and the mining drill is useful in these instances.
 
+The higher levels of the mining drill allow for drilling more blocks at once, substantially reducing mining time. At mark-2, the mining drill can drill 3 blocks at once, either 3-deep, 3-wide, or 3-tall. At mark-3, the mining drill can drill 9-blocks at once in a 3x3 layout around the block selected. Switching between these modes can be done by shift-clicking.
+
 **Advice:** Since these tools require substantially more diamonds than the mining laser, and yet drills slower, it is suggested that a mining laser be built first.
 
 ## Mining laser ![mining laser mk1 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_laser_mk1.png) ![mining laser mk2 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_laser_mk2.png) ![mining laser mk3 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_laser_mk3.png)
