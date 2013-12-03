@@ -10,6 +10,11 @@ This electric tool illumates the area in front of the player. While it is electr
 
 **Note:** This tool is currently buggy (see issue #98) and is not enabled by default. To enable this tool, edit `~/.minetest/worlds/CURRENT_WORLD/technic.conf` and alter the `enable_flashlight` line to set it to `true`.
 
+## Lava can ![lava can icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_lava_can.png)
+The lava can works similarly to the bucket tool and the water can, but instead of carrying water, it can carry lava source blocks (the ones that aren't animated), up to 8 at a time. To use, simply equip and click on lava source blocks (they will highlight in black). Then clicking anywhere where there isn't a lava source block will place them again.
+
+**Warning:** Be careful where you place these source blocks! Since you're placing lava source blocks, lava will flow out of them and may trap or burn you depending on where you are.
+
 ## Mining drill ![mining drill mk1 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_drill.png) ![mining drill mk2 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_drill_mk2.png) ![mining drill mk3 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_drill_mk3.png)
 This electric tool operates similarly to a pickaxe, though every block takes exactly one click to drill out. While the Mining Laser allows for faster collection of bulk minerals, it's cutting path can sometimes be undesirable, and the mining drill is useful in these instances.
 
@@ -32,11 +37,6 @@ This manual tool allows for harvesting latex from rubber trees. Extracting latex
 The water can works similarly to the bucket tool from minetest_game, but it can hold 16 `water_source` (the water blocks that don't look like they're flowing) blocks instead of 1. To use, simply equip the water can and click on water source blocks (they will highlight in black). Then clicking anywhere where there isn't a `water_source` block with the water can equipped will place them.
 
 **Warning:** Be careful where you place these source blocks! Since you're placing water source blocks, water will flow out of them and may trap or drown you depending on where you are.
-
-## Lava can ![lava can icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_lava_can.png)
-The lava can works similarly to the bucket tool and the water can, but instead of carrying water, it can carry lava source blocks (the ones that aren't animated), up to 8 at a time. To use, simply equip and click on lava source blocks (they will highlight in black). Then clicking anywhere where there isn't a lava source block will place them again.
-
-**Warning:** Be careful where you place these source blocks! Since you're placing lava source blocks, lava will flow out of them and may trap or burn you depending on where you are.
 
 ## Wrench ![wrench icon](https://raw.github.com/minetest-technic/technic/master/wrench/textures/technic_wrench.png)
 The manual tool allows for moving blocks which contain an inventory, like chests. A shift-right-click on a machine/chest will immediately add it to the inventory.
