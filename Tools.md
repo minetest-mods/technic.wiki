@@ -28,5 +28,15 @@ This electric tool is used for rotating nodes, much like the default Screwdriver
 ## Tree tap ![tree tap icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_tree_tap.png)
 This manual tool allows for harvesting latex from rubber trees. Extracting latex can be done by hitting rubber trees with it yields for 1 latex. The rubber tree will regenerate its latex supply over the course of a day.
 
+## Water can ![water can icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_water_can.png)
+The water can works similarly to the bucket tool from minetest_game, but it can hold 16 `water_source` (the water blocks that don't look like they're flowing) blocks instead of 1. To use, simply equip the water can and click on water source blocks (they will highlight in black). Then clicking anywhere where there isn't a `water_source` block with the water can equipped will place them.
+
+**Warning:** Be careful where you place these source blocks! Since you're placing water source blocks, water will flow out of them and may trap or drown you depending on where you are.
+
+## Lava can ![lava can icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_lava_can.png)
+The lava can works similarly to the bucket tool and the water can, but instead of carrying water, it can carry lava source blocks (the ones that aren't animated), up to 8 at a time. To use, simply equip and click on lava source blocks (they will highlight in black). Then clicking anywhere where there isn't a lava source block will place them again.
+
+**Warning:** Be careful where you place these source blocks! Since you're placing lava source blocks, lava will flow out of them and may trap or burn you depending on where you are.
+
 ## Wrench ![wrench icon](https://raw.github.com/minetest-technic/technic/master/wrench/textures/technic_wrench.png)
 The manual tool allows for moving blocks which contain an inventory, like chests. A shift-right-click on a machine/chest will immediately add it to the inventory.
