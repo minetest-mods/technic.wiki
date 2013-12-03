@@ -25,8 +25,6 @@ The higher levels of the mining drill allow for drilling more blocks at once, su
 ## Mining laser ![mining laser mk1 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_laser_mk1.png) ![mining laser mk2 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_laser_mk2.png) ![mining laser mk3 icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_mining_laser_mk3.png)
 This electric tool is a substantial upgrade above the pickaxe that you start mining with. The laser works by drilling directly forward 7 blocks making a path that's roughly 1-block in diameter. The laser is electric, requiring charging in a battery box (any voltage). As soon as an LV electrical system is set up, this is a great next step.
 
-**Note:** The mark2 and mark3 lasers are not implemented yet.
-
 ## Sonic screwdriver ![sonic screwdriver icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_sonic_screwdriver.png)
 This electric tool is used for rotating nodes, much like the default Screwdriver tool, but loses charge instead of durability. This is useful for any nodes which have a "front" direction, like stairs, machines, furniture, etc. Nodes are rotated around the Y-axes (vertical).
 
