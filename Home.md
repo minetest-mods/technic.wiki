@@ -1,4 +1,4 @@
-Welcome to the technic wiki!
+# Welcome to the technic wiki!
 
 * [[Machines]]
 * [[Chests]]
