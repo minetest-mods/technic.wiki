@@ -1,6 +1,8 @@
 # Welcome to the technic wiki!
 
-(summery that needs to be written) (screenshot)
+(summery that needs to be written)
+
+![screenshot](https://mail.incredible.ninja/cloud/index.php/s/faECL6CRmNEHTNH/download)
 
 * ![technic_hv_grinder_front](https://mail.incredible.ninja/cloud/index.php/s/1ahnTnnYoPS5f7A/download) [[Machines]]
 * ![technic_mithril_chest_front](https://mail.incredible.ninja/cloud/index.php/s/urr5HIEcePDLskD/download) [[Chests]]
