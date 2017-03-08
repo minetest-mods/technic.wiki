@@ -11,10 +11,10 @@ Circuits are also grouped into 3 different categories based on how much power th
 ## Getting started
 The first step to working with the more advanced machines are to get a basic electrical circuit set up for converting coal into power for other machines. This will rely on the following:
 
-![LV_Fuel_Fired_Generator_Crafting](https://mail.incredible.ninja/cloud/index.php/s/JLNMd5XBJL6UTwH/download) 1x LV Fuel Fired Generator
+[[/images/LV_Fuel_Fired_Generator_Crafting.png]] 1x LV Fuel Fired Generator
 
-![Switching_station_crafting](https://mail.incredible.ninja/cloud/index.php/s/HWJ5Jr5CMwWzzyV/download) 1x Switching station
+[[/images/Switching_station_crafting.png]] 1x Switching station
 
-![LV_cable_Crafting](https://mail.incredible.ninja/cloud/index.php/s/58dbruNraipefKz/download) 2x LV Cable
+[[/images/LV_cable_Crafting.png]] 2x LV Cable
 
 The generator and switching station should be placed side-by-side with the wire underneath connecting both of them. Once this is done, additional consumers can be added to the network. A grinder or extractor are both good choices to expand the capabilities of the coal-fired smelter and coal-fired alloy furnace that you already have.
