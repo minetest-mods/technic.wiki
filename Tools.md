@@ -8,8 +8,6 @@ This electric tool speeds up harvesting of wood by allowing the harvesting of an
 ## Flashlight ![flashlight icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_flashlight.png)
 This electric tool illumates the area in front of the player. While it is electric, and so requires charging, to use it one only needs to equip it. Punching with this tool does nothing.
 
-**Note:** This tool is currently buggy (see issue #98) and is not enabled by default. To enable this tool, edit `~/.minetest/worlds/CURRENT_WORLD/technic.conf` and alter the `enable_flashlight` line to set it to `true`.
-
 ## Lava can ![lava can icon](https://raw.github.com/minetest-technic/technic/master/technic/textures/technic_lava_can.png)
 The lava can works similarly to the bucket tool and the water can, but instead of carrying water, it can carry lava source blocks (the ones that aren't animated), up to 8 at a time. To use, simply equip and click on lava source blocks (they will highlight in black). Then clicking anywhere where there isn't a lava source block will place them again.
 
