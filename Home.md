@@ -1,6 +1,6 @@
 # Welcome to the technic wiki!
 
-technic is a simple modpack allowing for factories in minetest, from simple water-wheel ore proccessing centers, to massive nuclear-powered force-field networks!
+Technic is a simple modpack allowing for factories in Minetest, from simple water-wheel ore processing centers, to massive nuclear-powered force-field networks!
 
 [[/images/Technic Screenshot.png]]
 
