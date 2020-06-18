@@ -1,4 +1,4 @@
-#Solar array
+# Solar array
 
 The solar array is an assembly of panels into a powerful array
 
