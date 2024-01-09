@@ -6,3 +6,4 @@ This is list of all generators available in technic mod:
 - LV [[solar-array]].
 - MV [[solar-array]].
 - HV [[solar-array]].
+- HV reactor: <https://mt-builder.neocities.org/nuclreact>
