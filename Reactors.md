@@ -18,3 +18,5 @@ If no amount of solar power is enough to sate your hunger for power, why not giv
 	W = water node, # = reactor core, | = HV cable
     The man-hole and the HV cable are only in the middle, and the man-hole
     is optional.
+
+Stainless steel blocks can be used in place of lead, but they will be converted into lead.
